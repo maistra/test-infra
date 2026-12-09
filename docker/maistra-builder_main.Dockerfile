@@ -1,6 +1,6 @@
 FROM registry.access.redhat.com/ubi9/ubi
 
-ENV GOLANG_VERSION=1.27.4
+ENV GOLANG_VERSION=1.27.5
 ENV GOPROXY="https://proxy.golang.org,direct"
 ENV GO111MODULE=on
 ENV GOSUMDB=sum.golang.org
@@ -87,7 +87,7 @@ RUN set -eux; \
     tar -xzf /tmp/gc.tar.gz -C /usr/local && rm -f /tmp/gc.tar.gz
 
 # Bazel
-ENV BAZEL_VERSION=9.3.2
+ENV BAZEL_VERSION=9.3.3
 RUN set -eux; \
     \
     case $(uname -m) in \
